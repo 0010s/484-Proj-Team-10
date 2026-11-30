@@ -30,5 +30,5 @@ Ari: adedeog1@jh.edu
 
 Thank you so much for replying our emails and offer help in our final project!
 
-Best,
+Best,\
 Shiyu & Ari
