@@ -12,7 +12,7 @@ We also upload all of our output plots and values(listed as css) in each steps i
 Our work division in final project is:
 ## Code
 Step 1&2: Shiyu
-Step 3: Shiyu & Ari
+/Step 3: Shiyu & Ari
 Step 4: Ari
 Step 6&7: Shiyu
 Step 8: Shiyu& Ari
