@@ -3,8 +3,8 @@
 Hi Dear TA and Dr. Wang,
 
 This is Shiyu and Ari. We are Team10.
-To check our code, please view file 'Python_code'.
-We also upload all of our output plots and values(listed as css) in each steps in Report_fig&csv, our report only shown selected figs due to there is too many channels.
+To check our code, please view file [Python_code](https://github.com/0010s/484-Proj-Team-10/tree/main/Python_codes)./
+We also upload all of our output plots and values(listed as csv) in each steps in [Report_fig&csv](https://github.com/0010s/484-Proj-Team-10/tree/main/Report_figs%26scsv), our report only shown selected figs due to there is too many channels.
 
 ### The stimulus file of Set 19 has incorrect trial numbers, so we cannot process Step 6~8 on Set19. We notified this with our TA, and also mentioned it in our report.
 
